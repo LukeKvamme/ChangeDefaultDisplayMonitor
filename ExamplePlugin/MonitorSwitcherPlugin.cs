@@ -10,7 +10,7 @@ namespace MonitorSwitcher
         public const string PluginAuthor = "Ovalsquare";
         public const string PluginName = "MonitorSwitcher";
         public const string PluginGUID = PluginAuthor + "." + PluginName;
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.0.2";
 
         internal static string PendingStartupMonitor;
 
@@ -21,7 +21,7 @@ namespace MonitorSwitcher
 
             On.RoR2.Console.CacheConVars += OnCacheConVars;
             On.RoR2.Console.LoadStartupConfigs += OnLoadStartupConfigs;
-            On.RoR2.UI.SettingsPanelController.Start += SettingsRowInjector.OnSettingsPanelStart;
+            On.RoR2.UI.SettingsPanelController.Awake += SettingsRowInjector.OnSettingsPanelAwake;
             On.RoR2.UI.SettingsPanelController.OnEnable += SettingsRowInjector.OnSettingsPanelEnable;
             On.RoR2.RoR2Application.OnMainMenuControllerInitialized += OnMainMenuControllerInitialized;
             MonitorManager.DisplayChanged += OnDisplayChanged;
@@ -79,7 +79,7 @@ namespace MonitorSwitcher
         {
             On.RoR2.Console.CacheConVars -= OnCacheConVars;
             On.RoR2.Console.LoadStartupConfigs -= OnLoadStartupConfigs;
-            On.RoR2.UI.SettingsPanelController.Start -= SettingsRowInjector.OnSettingsPanelStart;
+            On.RoR2.UI.SettingsPanelController.Awake -= SettingsRowInjector.OnSettingsPanelAwake;
             On.RoR2.UI.SettingsPanelController.OnEnable -= SettingsRowInjector.OnSettingsPanelEnable;
             On.RoR2.RoR2Application.OnMainMenuControllerInitialized -= OnMainMenuControllerInitialized;
             MonitorManager.DisplayChanged -= OnDisplayChanged;

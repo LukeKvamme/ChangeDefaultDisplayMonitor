@@ -1,6 +1,6 @@
 ﻿{
 	"name": "ChangeDefaultDisplayMonitor",
-	"version_number": "1.0.0",
+	"version_number": "1.0.2",
 	"website_url": "https://github.com/LukeKvamme/ChangeDefaultDisplayMonitor",
 	"description": "Lets you choose which monitor the game runs on, right from the in-game settings: Adds a **Display Monitor** option to **Options → Video**. This setting persists across restarts, so the game will launch onto whichever display you set.",
 	"dependencies": [

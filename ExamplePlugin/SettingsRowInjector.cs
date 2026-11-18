@@ -10,7 +10,7 @@ namespace MonitorSwitcher
         private static readonly FieldInfo SettingsControllersField =
             typeof(SettingsPanelController).GetField("settingsControllers", BindingFlags.Instance | BindingFlags.NonPublic);
 
-        public static void OnSettingsPanelStart(On.RoR2.UI.SettingsPanelController.orig_Start orig, SettingsPanelController self)
+        public static void OnSettingsPanelAwake(On.RoR2.UI.SettingsPanelController.orig_Awake orig, SettingsPanelController self)
         {
             InjectRow(self);
             orig(self);
